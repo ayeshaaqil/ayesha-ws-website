@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Ayesha Web Studio</title><desc id="desc">Minimal teal A monogram with gold accents on a warm cream background.</desc>
+<rect width="600" height="600" fill="#f5efe5"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M190 335 300 105 410 335" stroke="#27645e" stroke-width="19"/>
+<path d="M235 335 300 202 365 335" stroke="#27645e" stroke-width="13"/>
+<path d="M172 286H428" stroke="#b69a5b" stroke-width="8"/>
+<path d="M210 365H390" stroke="#b69a5b" stroke-width="5"/>
+<path d="M260 248 300 287 340 248" stroke="#b69a5b" stroke-width="7"/>
+</g>
+<text x="300" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="47" letter-spacing="12" fill="#245a55">AYESHA</text>
+<text x="300" y="456" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" letter-spacing="9" fill="#b69a5b">WEB STUDIO</text>
+</svg>
