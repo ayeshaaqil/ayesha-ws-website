@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayeshaaqil.github.io/ayesha-ws-website/sitemap.xml
