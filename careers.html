@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f3d">
+  <meta name="description" content="Apply to work with Ayesha Web Studio. Share your skills, experience and CV.">
+  <title>Careers | Ayesha Web Studio</title>
+  <link rel="icon" href="assets/ayesha-web-studio-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> AYESHA WEB STUDIO · CAREERS <a href="index.html">Back to studio <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ayesha Web Studio home">
+      <img src="assets/ayesha-web-studio-logo.svg" alt="Ayesha Web Studio logo">
+      <span><strong>AYESHA</strong><small>WEB STUDIO</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#services">Services</a><a href="guides.html">Guides</a><a href="index.html#about">About</a><a href="index.html#work">Work</a><a href="index.html#process">Process</a><a href="careers.html">Careers</a><a class="nav-cta" href="index.html#contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="content-hero">
+      <div class="section">
+        <div class="eyebrow"><span class="eyebrow-line"></span> WORK WITH AYESHA WEB STUDIO</div>
+        <h1>Good work begins<br>with <em>good people.</em></h1>
+        <p>Interested in working with us? Tell us about your skills, experience and the kind of work you enjoy. Share your details below and attach your CV.</p>
+      </div>
+    </section>
+    <section class="contact-section">
+      <div class="section contact-layout">
+        <div class="contact-copy">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> APPLICATIONS</div>
+          <h2>Bring your<br><em>skills to the table.</em></h2>
+          <p>We welcome thoughtful applications from people interested in web, AI, automation, content and digital projects. We’ll review your information and contact you if there’s a suitable opportunity.</p>
+          <div class="contact-direct"><span class="contact-direct-icon">↗</span><div><small>APPLICATION EMAIL</small><a href="mailto:ayeshawebstudio@gmail.com">ayeshawebstudio@gmail.com</a></div></div>
+        </div>
+        <form class="contact-form" action="https://formsubmit.co/ayeshawebstudio@gmail.com" method="POST" enctype="multipart/form-data">
+          <div class="form-heading"><span>JOB APPLICATION</span><span class="form-spark">✳</span></div>
+          <input type="hidden" name="_subject" value="New Job Application — Ayesha Web Studio">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+          <label for="applicant-name">Full name</label>
+          <input id="applicant-name" name="Full name" type="text" placeholder="Your full name" autocomplete="name" required>
+          <div class="form-row">
+            <div><label for="applicant-email">Email address</label><input id="applicant-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+            <div><label for="applicant-phone">WhatsApp number</label><input id="applicant-phone" name="WhatsApp number" type="tel" placeholder="+92..." autocomplete="tel" required></div>
+          </div>
+          <label for="position">Position / area of interest</label>
+          <select id="position" name="Position applied for" required>
+            <option value="" disabled selected>Select an area</option>
+            <option>Web Design & Development</option>
+            <option>AI & Workflow Automation</option>
+            <option>AI Agents & Integrations</option>
+            <option>Digital Content & Social Media</option>
+            <option>AI Training / Instruction</option>
+            <option>Internship / Entry-level</option>
+            <option>Other</option>
+          </select>
+          <label for="experience">Skills and experience</label>
+          <textarea id="experience" name="Skills and experience" rows="4" placeholder="Tell us about your relevant skills, experience and availability..." required></textarea>
+          <label for="portfolio">Portfolio / LinkedIn link <span style="font-weight:400;color:#87938c">(optional)</span></label>
+          <input id="portfolio" name="Portfolio or LinkedIn" type="url" placeholder="https://">
+          <label for="cv">Attach your CV (PDF, DOC or DOCX)</label>
+          <input id="cv" name="CV attachment" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+          <p class="form-hint">Maximum file size: 10 MB. Your application and CV will be emailed to Ayesha Web Studio.</p>
+          <button class="button button-dark form-submit" type="submit">Submit application <span>↗</span></button>
+          <p class="form-hint">Please share only information relevant to your application. Submitting this form does not guarantee employment.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="index.html"><img src="assets/ayesha-web-studio-logo.svg" alt=""><span><strong>AYESHA</strong><small>WEB STUDIO</small></span></a>
+      <p>Thoughtful digital experiences.<br>Smarter systems for real life.<br>Karachi, Pakistan.</p>
+      <div class="footer-links"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="mailto:ayeshawebstudio@gmail.com">Email</a></div>
+      <a href="#" class="back-top">Back to top ↑</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Ayesha Web Studio. All rights reserved.</span><span>DESIGNED WITH PURPOSE <b>✳</b></span></div>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    const applicationForm = document.querySelector('form.contact-form');
+    if (applicationForm) applicationForm.addEventListener('submit', event => {
+      const cv = document.getElementById('cv');
+      if (cv && cv.files[0] && cv.files[0].size > 10 * 1024 * 1024) {
+        event.preventDefault();
+        alert('Please attach a CV smaller than 10 MB.');
+      }
+    });
+  </script>
+</body>
+</html>
